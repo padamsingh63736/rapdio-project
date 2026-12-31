@@ -1,0 +1,462 @@
+
+
+
+
+
+#p1{
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    margin-bottom: 0;
+    min-width: 1200px;
+    box-sizing: border-box;
+    z-index: 1000;
+    display:flex ;
+    justify-content: space-between;
+    align-items: center;
+    background-color:white;
+    margin: 0 auto;
+    padding: 20px 8%;
+}
+#nav-right{
+    display: flex; 
+    align-items: center;
+    font-family:  Verdana, Geneva, sans-serif;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    
+   
+}
+#logo{
+    height: 55px;
+    width: 100px;
+    margin-right: 25PX;
+    padding: 0;
+    display: block;
+
+}
+#p1 ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 35px;
+    font-size: 15px;
+    margin: 0;
+    padding: 0;
+}
+#download-btn{
+    background-color: black;
+    color:white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    margin-left: 20px;
+}
+#top-part{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 10%;
+    background-color: #dcdfe6;
+    
+}
+*{
+    font-family: "Noto Sans", "Noto Sans Fallback", "Noto Sans", system-ui, sans-serif;
+}
+#text{
+    width: 50%;
+    margin-top: 10px;
+}
+#text h1{
+    font-size: 46px;
+    font-weight: 300;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+#text h1 b {
+    font-weight: 700;
+    color: #2b2b2b;
+
+}
+#text h4 {
+    font-size:  18px;
+    font-weight: 700;
+    color: #2b2b2b;
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+#text p{
+    font-size: 20px;
+    font-weight: 550;
+    line-height: 1.6;
+    color: #666666;
+    width: 90%;
+    margin-top:0;
+}
+#image{
+    width: 48%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+#image-box img{
+    width: 185px;
+    height: 240px;
+    object-fit: cover;
+    margin-bottom: 120px;
+    margin-left: 40px;
+    border-radius: 50% 50% 0px 50%;
+}
+#image-box2 img{
+    width: 280px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 0px 80px 80px 80px ;
+    margin-top: 200px;
+}
+#yellow-bar{
+    margin-top: 400px;
+    width: 30px;
+    height: 150px;
+    background-color: #F9C935;
+    border-radius: 35px 0px 35px 35px;
+    margin-right: 10px;
+    z-index: 1;
+}
+#white-bar{
+    width: 140px;
+    height: 55px;
+    background-color: #FFFFFF;
+    border-radius: 30px;
+}
+#second-top{
+    display: flex;
+     align-items: center;
+     justify-content: space-between;
+     padding: 80px 10%;
+     
+}
+#text2{
+    width: 35%;
+}
+#text2 h1{
+    font-size: 32px;
+    font-weight: 700;
+    color: #2b2b2b;
+    margin-bottom: 18px;
+
+}
+#text2 p{
+    font-size: 21px;
+    line-height: 1.6;
+    color: #666666
+}
+#founder-image{
+    width: 55%;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    text-align: center;
+}
+#img1,#img2,#img3{
+    width: 40%;
+}
+#founder-image img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 30px 30px 0px 30px;
+    background-color: #f9c935;
+    margin-bottom: 12px;
+}
+#founder-image h4{
+    font-size: 14px;
+    font-weight: 700;
+    color: #2b2b2b;
+    margin: 5px 0px;
+    white-space: nowrap;
+}
+#founder-image p{
+    font-size: 14px;
+    color: #777777;
+    margin:0px;
+}
+#line {
+    display: block;
+    height: 3px;
+    width: 65px;
+    border-radius: 50px;
+    background-color: #f9c935;
+    margin: -5px 0 35px 0;}
+#part3 {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    background-image: url(images/teamimage2.jpg);
+    background-size: cover;
+    background-position:  center bottom;
+    background-repeat: no-repeat;
+    display: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    box-sizing: border-box;
+
+}
+#part3 h1{
+    font-size: 56px;
+    font-weight: 800;
+     color: #dcdfe6;
+     margin-top: 70px;
+     margin-bottom: 15px;
+
+}
+#part3 > * {
+    position: relative;
+    z-index: 2;
+    font-family: 'segoe UI',arial, sans-serif;
+    margin-top: 30px;
+    transform: translateY(40px);
+}
+#part3 h1, #part3 h2, #part3 h3{
+    font-size: 56px;
+    font-weight: 300;
+    margin: 0 0 32px 0;
+    
+}
+#part3::after {
+    content: "";
+    position: absolute;
+    inset: 0; 
+    background-color: rgba(215, 156, 19, 0.45); 
+    pointer-events: none;
+}
+#work {
+    position: relative;
+    z-index: 2;
+    background-color: black;      
+    color: #dcdfe6;                 
+    border: none;
+    padding: 16px 42px;             
+    font-size: 16px;
+    font-family: sans-serif;
+    cursor: pointer;
+    border-radius: 0px 50px 50px 50px;
+}
+#work:hover {
+    background-color: #222222;
+}
+#footer{
+    
+    background-color: black;
+    color: white;
+    padding: 45px 20% 25px 20px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    width: 100%;
+    
+}
+#footer-top{
+    max-width: 1000px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px;
+    padding-bottom: 30px;
+    margin-left: 190px;
+    height: auto;
+}
+#footer h4{
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+#footer p{
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 12px;
+
+}
+#footer p:hover{
+    color:#F9C935;
+
+}
+#footer img{
+    width: 135px;
+    display: block;
+    margin-bottom: 14px;
+    border: 1px;
+    border-radius: 6px;
+}
+#column5 h4{
+    text-align: center;
+    margin-top: 15px;
+}
+#social{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+#social p{
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0;
+}
+#column1, #column2, #column3, #column4, #column5{
+    margin: 0;
+    padding: 0;
+
+}
+#footer-bottom{
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+    padding-top: 18px;
+}
+#footer-bottom p{
+    color: grey;
+    font-size: 12px;
+    font-weight: 400;
+    margin: 0;
+}
+#social img{
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    border: none;
+    border-radius: 0;
+    display: inline-block;
+}
+@media (max-width: 768px){
+     #p1{
+        width: 100%;
+        padding: 10px;
+        flex-direction: column;
+        gap: 10px;
+    }
+    #nav-right{
+        flex-direction: column;
+        font-size: 14px;
+        gap: 10px;
+    }
+    #p1 ul{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    #download-btn{
+        margin-left: 0;
+    }
+    #top-part{
+        flex-direction: column;
+        padding: 30px 20px;
+        height: auto;
+        gap: 30px;
+    }
+    #text{
+        width: 100%
+        text-align: left;
+    }
+    #text h1{
+        font-size: 32px;
+        line-height: 1.2;
+    }
+    #image{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        height: auto;
+    }
+    #image-box,
+    #image-box2{
+        position: static;
+        width: 85%;
+        max-width: 280px;
+        height: auto;
+        margin-bottom: 15px;
+    }
+    #yellow-bar{
+        display: none;
+    }
+    #second-top{
+        flex-direction: column;
+        padding: 30px 20px;
+        height: auto;
+    }
+    #text2{
+        width: 100%;
+        margin-bottom: 25px;
+    }
+    #text2 h1{
+        font-size: 28px;
+    }
+    #founder-image{
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+    #img1,
+    #img2,
+    #img3, {
+        width: 100%;
+        max-width: 260px; 
+        text-align: center;
+    }
+    #img1 img,
+    #img2 img,
+    #img3 img{
+        width: 100%;
+        height: auto;
+    }
+    #part3 h1{
+        font-size:28px;
+
+    }
+    #part3 p{
+        width: 100%;
+        font-size: 16px;
+    }
+    #work{
+        width: 80%;
+        max-width: 220px;
+    }  
+ #footer{
+        padding: 30px 20px;
+    }
+    #footer-top{
+        flex-direction: column;
+        gap: 23px;
+        padding-bottom: 20px;
+
+    }
+    #footer img{
+        width: 120px;
+    }
+    #social{
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    #column4{
+        font-size: 16px;
+    }
+    #footer-bottom{
+        padding-top: 15px;
+    }
+}
+
+
+    
+    
+
